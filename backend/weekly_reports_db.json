@@ -1,0 +1,189 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "manager",
+      "password_hash": "$2a$10$2RpVaxo7lO8OK4wrqaC0Re.7ZhZ3OElg7L4lq3rmsBKBHfosqKoNO",
+      "role": "manager",
+      "created_at": "2026-07-07T17:15:38.881Z"
+    },
+    {
+      "id": 2,
+      "username": "alice",
+      "password_hash": "$2a$10$2RpVaxo7lO8OK4wrqaC0ReQJKoKekQBQJXOwKxssVNFnECrDlmNY.",
+      "role": "team_member",
+      "created_at": "2026-07-07T17:15:38.882Z"
+    },
+    {
+      "id": 3,
+      "username": "bob",
+      "password_hash": "$2a$10$2RpVaxo7lO8OK4wrqaC0ReG0H3vU6icz0IAzYAk7WIRbiEPuofviK",
+      "role": "team_member",
+      "created_at": "2026-07-07T17:15:38.882Z"
+    },
+    {
+      "id": 4,
+      "username": "1manager",
+      "password_hash": "$2a$10$m2EFtyBOSO1jlJeEStpGlOGs8wZb6K8gUUi6vyQfrZj6MSsk6IJjq",
+      "role": "manager",
+      "created_at": "2026-07-07T17:19:10.507Z"
+    },
+    {
+      "id": 5,
+      "username": "member",
+      "password_hash": "$2a$10$7R7g3UuZFtymqOb2Dy1uue.QlE5dtwp17X0AlUx/9vHwMxrQ4d8qa",
+      "role": "team_member",
+      "created_at": "2026-07-07T17:24:22.089Z"
+    },
+    {
+      "id": 6,
+      "username": "imakumarasinghe00@gmail.com",
+      "password_hash": "$2a$10$dX5Zi5bNT30IR.lttSPlvewdj9zjiIy79yDXIQBM1gVGSOZe8ewAW",
+      "role": "team_member",
+      "created_at": "2026-07-08T02:16:07.476Z"
+    },
+    {
+      "id": 7,
+      "username": "manager@gmail.com",
+      "password_hash": "$2a$10$oRsembv4FYv/cpAURWduFu.Qoq1Khhe7A0WI/BqDh/3TnrSoMYuyO",
+      "role": "manager",
+      "created_at": "2026-07-08T02:21:23.567Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "Client Portal Delivery",
+      "description": "Implementation of client facing interface and data reporting",
+      "created_at": "2026-07-07T17:15:38.882Z"
+    },
+    {
+      "id": 2,
+      "name": "Internal R&D AI Tool",
+      "description": "R&D on AI-driven team dashboard automation",
+      "created_at": "2026-07-07T17:15:38.882Z"
+    },
+    {
+      "id": 3,
+      "name": "Marketing Website Redesign",
+      "description": "Improving website landing page and SEO optimization",
+      "created_at": "2026-07-07T17:15:38.882Z"
+    },
+    {
+      "id": 4,
+      "name": "Database Migration",
+      "description": "Migrating main production databases to cloud platform",
+      "created_at": "2026-07-07T17:15:38.882Z"
+    },
+    {
+      "id": 5,
+      "name": "ERP System",
+      "description": "new project",
+      "created_at": "2026-07-07T17:23:35.995Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "project_id": 1,
+      "week_start_date": "2026-06-22",
+      "tasks_completed": "[\"Completed core page layout and CSS variables\",\"Set up Git hooks and lint configurations\"]",
+      "tasks_planned": "[\"Integrate JSON Web Token auth endpoints\",\"Set up SQL schema scripts\"]",
+      "blockers": "[\"Staging API was unstable on Tuesday afternoon, resolved by DevOps\"]",
+      "hours_worked": 35.5,
+      "notes": "Collaborated closely with Bob on marketing layout styles.",
+      "status": "submitted",
+      "submitted_at": "2026-06-26T16:45:00.000Z",
+      "created_at": "2026-07-07T17:15:38.882Z"
+    },
+    {
+      "id": 2,
+      "user_id": 3,
+      "project_id": 3,
+      "week_start_date": "2026-06-22",
+      "tasks_completed": "[\"Drafted copywriting outline for landing page\",\"Updated SEO keyword list\"]",
+      "tasks_planned": "[\"Run initial A/B test with user groups\",\"Finalize logo assets\"]",
+      "blockers": "[\"Awaiting legal approval for new marketing logo design\"]",
+      "hours_worked": 24,
+      "notes": "Design feedback pending.",
+      "status": "submitted",
+      "submitted_at": "2026-06-28T10:20:00.000Z",
+      "created_at": "2026-07-07T17:15:38.882Z"
+    },
+    {
+      "id": 3,
+      "user_id": 2,
+      "project_id": 2,
+      "week_start_date": "2026-06-29",
+      "tasks_completed": "[\"Created React charts dynamically using Recharts library\",\"Implemented backend auth checking\"]",
+      "tasks_planned": "[\"Work on AI RAG prompts\",\"Run manual validation routines\"]",
+      "blockers": "[]",
+      "hours_worked": 39,
+      "notes": "Vite build passes locally with no warning outputs.",
+      "status": "submitted",
+      "submitted_at": "2026-07-03T15:30:00.000Z",
+      "created_at": "2026-07-07T17:15:38.882Z"
+    },
+    {
+      "id": 4,
+      "user_id": 4,
+      "project_id": 2,
+      "week_start_date": "2026-07-06",
+      "tasks_completed": "[\"requiremnt gather\"]",
+      "tasks_planned": "[\"plan 1\"]",
+      "blockers": "[\"connect stakeholders\"]",
+      "hours_worked": 4.5,
+      "notes": "no",
+      "status": "submitted",
+      "submitted_at": "2026-07-07T17:22:25.098Z",
+      "created_at": "2026-07-07T17:22:25.107Z"
+    },
+    {
+      "id": 5,
+      "user_id": 5,
+      "project_id": 1,
+      "week_start_date": "2026-07-06",
+      "tasks_completed": "[\"task 1\"]",
+      "tasks_planned": "[\"taskk 2\"]",
+      "blockers": "[\"no\"]",
+      "hours_worked": 19,
+      "notes": "no",
+      "status": "submitted",
+      "submitted_at": "2026-07-07T17:26:48.210Z",
+      "created_at": "2026-07-07T17:26:48.213Z"
+    },
+    {
+      "id": 6,
+      "user_id": 6,
+      "project_id": 5,
+      "week_start_date": "2026-07-06",
+      "tasks_completed": "[\"task 1\",\"task 2\"]",
+      "tasks_planned": "[\"task 1\"]",
+      "blockers": "[\"no\"]",
+      "hours_worked": 20,
+      "notes": "no",
+      "status": "submitted",
+      "submitted_at": "2026-07-08T02:17:13.926Z",
+      "created_at": "2026-07-08T02:17:13.930Z"
+    }
+  ],
+  "user_projects": [
+    {
+      "user_id": 2,
+      "project_id": 1
+    },
+    {
+      "user_id": 2,
+      "project_id": 2
+    },
+    {
+      "user_id": 3,
+      "project_id": 3
+    },
+    {
+      "user_id": 3,
+      "project_id": 4
+    }
+  ]
+}
